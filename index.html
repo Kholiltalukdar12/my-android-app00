@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>Manager Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <h2>Manager Inbox</h2>
+
+    <!-- চ্যাট লিস্ট -->
+    <div id="chat-list"></div>
+
+    <!-- চ্যাট ভিউ (লুকানো থাকবে) -->
+    <div id="chat-view" style="display:none;">
+      <button id="back-btn">← Back</button>
+      <h3 id="chat-title"></h3>
+      <div id="messages"></div>
+      <form id="message-form">
+        <input type="text" id="message-input" placeholder="Type a message..." required>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+
+    <!-- '+' বাটন -->
+    <button id="add-btn">+</button>
+
+    <!-- পপ-আপ ফর্ম -->
+    <div id="add-modal" style="display:none;">
+      <div class="modal-content">
+        <h3>Add Employee</h3>
+        <input type="text" id="employee-name" placeholder="Employee Name / ID" required>
+        <button id="create-chat-btn">Create Chat</button>
+        <button id="cancel-btn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase SDK (CDN) -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
