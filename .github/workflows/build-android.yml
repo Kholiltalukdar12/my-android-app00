@@ -22,7 +22,7 @@ jobs:
         run: npm install -g @capacitor/cli @capacitor/core @capacitor/android
 
       - name: Initialize Capacitor
-        run: npx cap init "Chat App" "com.yourcompany.chatapp" --web-dir=manager
+        run: npx cap init "Chat App" "com.yourcompany.chatapp" ----web-dir=.
 
       - name: Add Android Platform
         run: npx cap add android
